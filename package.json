@@ -1,6 +1,6 @@
 {
   "name": "dsh-ai-nav",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hao123-style navigation page for AI sites and knowledge bases: a search box, a tile board of verified entries, per-site search, bookmark import, a need-based recommender, and agent tools.",
   "license": "MIT",
   "author": "naturalth2012",
